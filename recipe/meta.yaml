@@ -1,5 +1,5 @@
 {% set name = "itables" %}
-{% set version = "2.9.1" %}
+{% set version = "2.9.2" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/mwouts/itables/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 5efb85497cd9bcdb545ed473a33c6450369ccebb963d6e87f84e0cfc1e8b7e02
+  sha256: b81d5d1f9214b3622c6a9cf022cbc2da12341c2ec8131ce3bed630ee4183554f
 
 build:
   number: 0
